@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.11.1` (2026-08-08)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-30
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 33,426 · **Forks**: 4,090 · **Open issues**: 3,226 · **Contributors**: 301
+- **Stars**: 33,448 · **Forks**: 4,093 · **Open issues**: 3,227 · **Contributors**: 301
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 3068 · **Open PRs**: 40 · **Closed issues**: 3168 · **Open issues**: 58 · **Commits**: 7411
+- **Releases**: 147 · **Merged PRs**: 3070 · **Open PRs**: 44 · **Closed issues**: 3168 · **Open issues**: 59 · **Commits**: 7413
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 155 | 16 | 146 | 16 | 236 |
-| last60d | 2026-09-30 | 0 | 233 | 19 | 223 | 18 | 448 |
-| 90d | 2026-08-31 | 0 | 285 | 20 | 260 | 22 | 576 |
-| last180d | 2026-06-02 | 4 | 393 | 38 | 333 | 24 | 715 |
-| 360d | 2025-12-04 | 10 | 571 | 39 | 469 | 25 | 979 |
-| last720d | 2024-12-09 | 26 | 829 | 39 | 751 | 30 | 1918 |
+| 30d | 2026-10-31 | 0 | 157 | 20 | 146 | 17 | 185 |
+| last60d | 2026-10-01 | 0 | 233 | 23 | 223 | 19 | 403 |
+| 90d | 2026-09-01 | 0 | 284 | 24 | 260 | 22 | 545 |
+| last180d | 2026-06-03 | 4 | 394 | 42 | 330 | 25 | 711 |
+| 360d | 2025-12-05 | 9 | 571 | 43 | 467 | 26 | 957 |
+| last720d | 2024-12-10 | 26 | 829 | 43 | 751 | 31 | 1910 |
 
 ## Release assets
 
@@ -79,6 +79,17 @@ Lowest-scoring checks:
 | [nuclei_3.11.1_windows_386.zip](https://github.com/projectdiscovery/nuclei/releases/download/v3.11.1/nuclei_3.11.1_windows_386.zip) | 42.0 MiB | `native/win/x64` |
 | [nuclei_3.11.1_windows_amd64.zip](https://github.com/projectdiscovery/nuclei/releases/download/v3.11.1/nuclei_3.11.1_windows_amd64.zip) | 43.9 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **45** distros on [repology.org](https://repology.org/project/nuclei). **17** are ✅ on the latest upstream release, **24** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `3.11.1` | ✅ latest |
+| Fedora rawhide | `3.11.0` | ⚠️ outdated |
+| Nix unstable | `3.11.1` | ✅ latest |
+| Alpine edge | `3.11.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for nuclei lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nuclei` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -88,4 +99,4 @@ Install metadata for nuclei lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:14:32Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:18:55Z._
