@@ -14,11 +14,11 @@ x install nuclei
 
 ## 代码洞察
 
-合计: **212,002** 行代码（覆盖前 5 种语言、共 **1720** 个文件）。
+合计: **213,625** 行代码（覆盖前 5 种语言、共 **1733** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 196,322 | 23,947 | 28,647 | 1359 |
+| Go | 197,945 | 24,137 | 28,909 | 1372 |
 | Yaml | 8,773 | 463 | 1,175 | 316 |
 | Json | 4,506 | 0 | 1 | 7 |
 | TypeScript | 1,641 | 3,191 | 1,374 | 37 |
@@ -48,22 +48,22 @@ x install nuclei
 
 ## 流行度
 
-- **Star**: 33,709 · **Fork**: 4,120 · **开放 issue**: 3,415 · **贡献者**: 315
+- **Star**: 33,726 · **Fork**: 4,100 · **开放 issue**: 3,422 · **贡献者**: 315
 
 ## 累计统计
 
-- **发布数**: 147 · **已合并 PR**: 3273 · **开放 PR**: 41 · **已关闭 issue**: 3365 · **开放 issue**: 50 · **提交数**: 7706
+- **发布数**: 147 · **已合并 PR**: 3284 · **开放 PR**: 81 · **已关闭 issue**: 3376 · **开放 issue**: 46 · **提交数**: 7721
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 293 | 24 | 279 | 14 | 370 |
-| last60d | 2026-10-12 | 0 | 404 | 25 | 391 | 19 | 609 |
-| 90d | 2026-09-12 | 0 | 464 | 26 | 441 | 21 | 769 |
-| last180d | 2026-06-14 | 3 | 588 | 39 | 515 | 23 | 957 |
-| 360d | 2025-12-16 | 9 | 758 | 40 | 645 | 24 | 1194 |
-| last720d | 2024-12-21 | 26 | 1022 | 40 | 928 | 29 | 2192 |
+| 30d | 2026-11-12 | 0 | 303 | 64 | 290 | 10 | 385 |
+| last60d | 2026-10-13 | 0 | 413 | 65 | 399 | 15 | 624 |
+| 90d | 2026-09-13 | 0 | 475 | 66 | 452 | 17 | 784 |
+| last180d | 2026-06-15 | 3 | 597 | 79 | 526 | 19 | 972 |
+| 360d | 2025-12-17 | 8 | 765 | 80 | 650 | 20 | 1209 |
+| last720d | 2024-12-22 | 26 | 1033 | 80 | 939 | 25 | 2207 |
 
 ## Release 资产
 
@@ -79,18 +79,6 @@ x install nuclei
 | [nuclei_3.11.1_windows_386.zip](https://github.com/projectdiscovery/nuclei/releases/download/v3.11.1/nuclei_3.11.1_windows_386.zip) | 42.0 MiB | `native/win/x64` |
 | [nuclei_3.11.1_windows_amd64.zip](https://github.com/projectdiscovery/nuclei/releases/download/v3.11.1/nuclei_3.11.1_windows_amd64.zip) | 43.9 MiB | `native/win/x64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/nuclei) 上共有 **47** 个发行版报告此项目。**25** 个 ✅ 已是最新上游版本，**17** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `3.11.1` | ✅ latest |
-| Nix unstable | `3.11.1` | ✅ latest |
-| Void | `3.11.1` | ✅ latest |
-| Alpine edge | `3.11.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 nuclei 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `nuclei` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -100,4 +88,4 @@ nuclei 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T14:54:25Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:03:49Z._
