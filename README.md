@@ -14,11 +14,11 @@ x install nuclei
 
 ## Code insight
 
-Total: **213,625** lines of code across **1733** files in the top 5 languages.
+Total: **215,088** lines of code across **1749** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 197,945 | 24,137 | 28,909 | 1372 |
+| Go | 199,408 | 24,393 | 29,122 | 1388 |
 | Yaml | 8,773 | 463 | 1,175 | 316 |
 | Json | 4,506 | 0 | 1 | 7 |
 | TypeScript | 1,641 | 3,191 | 1,374 | 37 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.11.1` (2026-08-08)
-- **Last commit**: 2026-12-14
+- **Last commit**: 2026-12-17
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 33,825 · **Forks**: 4,101 · **Open issues**: 3,440 · **Contributors**: 317
+- **Stars**: 33,842 · **Forks**: 4,097 · **Open issues**: 3,492 · **Contributors**: 319
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 3290 · **Open PRs**: 158 · **Closed issues**: 3378 · **Open issues**: 62 · **Commits**: 7722
+- **Releases**: 147 · **Merged PRs**: 3306 · **Open PRs**: 141 · **Closed issues**: 3393 · **Open issues**: 99 · **Commits**: 7738
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 292 | 138 | 280 | 26 | 329 |
-| last60d | 2026-10-17 | 0 | 412 | 143 | 398 | 31 | 596 |
-| 90d | 2026-09-17 | 0 | 476 | 144 | 445 | 33 | 763 |
-| last180d | 2026-06-19 | 3 | 593 | 156 | 524 | 35 | 959 |
-| 360d | 2025-12-21 | 8 | 764 | 158 | 645 | 36 | 1199 |
-| last720d | 2024-12-26 | 26 | 1036 | 158 | 937 | 41 | 2206 |
+| 30d | 2026-11-17 | 0 | 302 | 122 | 287 | 64 | 345 |
+| last60d | 2026-10-18 | 0 | 427 | 125 | 412 | 68 | 612 |
+| 90d | 2026-09-18 | 0 | 490 | 127 | 460 | 70 | 779 |
+| last180d | 2026-06-20 | 3 | 605 | 139 | 535 | 72 | 975 |
+| 360d | 2025-12-22 | 8 | 779 | 141 | 659 | 73 | 1215 |
+| last720d | 2024-12-27 | 26 | 1052 | 141 | 951 | 78 | 2222 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for nuclei lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T12:07:37Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T06:00:25Z._
