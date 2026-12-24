@@ -14,11 +14,11 @@ x install nuclei
 
 ## Code insight
 
-Total: **248,368** lines of code across **1913** files in the top 5 languages.
+Total: **248,451** lines of code across **1913** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 232,518 | 29,194 | 33,540 | 1551 |
+| Go | 232,601 | 29,203 | 33,550 | 1551 |
 | Yaml | 8,773 | 463 | 1,175 | 316 |
 | Json | 4,527 | 0 | 1 | 7 |
 | TypeScript | 1,785 | 3,442 | 1,501 | 38 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.11.1` (2026-08-08)
-- **Last commit**: 2026-12-22
+- **Last commit**: 2026-12-24
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 33,975 · **Forks**: 4,117 · **Open issues**: 3,561 · **Contributors**: 328
+- **Stars**: 33,996 · **Forks**: 4,105 · **Open issues**: 3,562 · **Contributors**: 329
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 3392 · **Open PRs**: 108 · **Closed issues**: 3493 · **Open issues**: 68 · **Commits**: 7827
+- **Releases**: 147 · **Merged PRs**: 3393 · **Open PRs**: 108 · **Closed issues**: 3494 · **Open issues**: 68 · **Commits**: 7828
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 314 | 95 | 315 | 37 | 348 |
-| last60d | 2026-10-24 | 0 | 492 | 99 | 491 | 41 | 619 |
-| 90d | 2026-09-24 | 0 | 559 | 100 | 550 | 43 | 822 |
-| last180d | 2026-06-26 | 3 | 683 | 106 | 625 | 45 | 1051 |
-| 360d | 2025-12-28 | 8 | 859 | 108 | 751 | 46 | 1289 |
-| last720d | 2025-01-02 | 26 | 1136 | 108 | 1047 | 50 | 2310 |
+| 30d | 2026-11-24 | 0 | 310 | 95 | 311 | 37 | 349 |
+| last60d | 2026-10-25 | 0 | 488 | 99 | 483 | 41 | 620 |
+| 90d | 2026-09-25 | 0 | 558 | 100 | 547 | 43 | 823 |
+| last180d | 2026-06-27 | 3 | 684 | 106 | 626 | 45 | 1052 |
+| 360d | 2025-12-29 | 8 | 857 | 108 | 752 | 46 | 1290 |
+| last720d | 2025-01-03 | 26 | 1136 | 108 | 1047 | 50 | 2308 |
 
 ## Release assets
 
@@ -79,18 +79,6 @@ Lowest-scoring checks:
 | [nuclei_3.11.1_windows_386.zip](https://github.com/projectdiscovery/nuclei/releases/download/v3.11.1/nuclei_3.11.1_windows_386.zip) | 42.0 MiB | `native/win/x64` |
 | [nuclei_3.11.1_windows_amd64.zip](https://github.com/projectdiscovery/nuclei/releases/download/v3.11.1/nuclei_3.11.1_windows_amd64.zip) | 43.9 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **47** distros on [repology.org](https://repology.org/project/nuclei). **25** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `HEAD` | 🔄 rolling |
-| Fedora rawhide | `3.11.1` | ✅ latest |
-| Nix unstable | `3.11.1` | ✅ latest |
-| Void | `3.11.1` | ✅ latest |
-| Alpine edge | `3.11.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for nuclei lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nuclei` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +88,4 @@ Install metadata for nuclei lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:49:48Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:53:29Z._
