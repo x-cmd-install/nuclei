@@ -1,0 +1,176 @@
+about:
+  description: "Nuclei is a fast, customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL, enabling collaboration to tackle trending vulnerabilities on the internet. It helps you find vulnerabilities in your applications, APIs, networks, DNS, and cloud configurations."
+  license: MIT
+  homepage: https://docs.projectdiscovery.io/tools/nuclei
+  head: 464f8b0
+  archived: false
+  latestVersion: "v3.11.1"
+  latestRelease: "v3.11.1"
+  latestPrerelease: ""
+  collectedAt: 2026-12-26T05:41:07Z
+timeline:
+  created: 2020-04-03
+  lastCommit: 2026-12-24
+  lastVersion: 2026-08-08
+  lastRelease: 2026-08-08
+  lastPrerelease: 
+popularity:
+  star: 34024
+  watcher: 269
+  fork: 4111
+  release: 147
+  contributor: 329
+  pullRequest: 4522
+  issue: 3564
+language:
+  Go: 9797483
+  TypeScript: 163349
+  HTML: 13303
+  Makefile: 10861
+  Go Template: 8459
+  JavaScript: 6978
+  Dockerfile: 550
+totalBytes: 10000983
+recent:
+  last30d:
+    since: 2026-11-26
+    release: 0
+    mergedPR: 306
+    openPR: 97
+    closedIssue: 311
+    openIssue: 37
+    commit: 350
+  last60d:
+    since: 2026-10-27
+    release: 0
+    mergedPR: 480
+    openPR: 102
+    closedIssue: 475
+    openIssue: 42
+    commit: 621
+  last90d:
+    since: 2026-09-27
+    release: 0
+    mergedPR: 557
+    openPR: 103
+    closedIssue: 547
+    openIssue: 44
+    commit: 824
+  last180d:
+    since: 2026-06-29
+    release: 3
+    mergedPR: 682
+    openPR: 109
+    closedIssue: 626
+    openIssue: 46
+    commit: 1053
+  last360d:
+    since: 2025-12-31
+    release: 8
+    mergedPR: 857
+    openPR: 111
+    closedIssue: 752
+    openIssue: 47
+    commit: 1291
+  last720d:
+    since: 2025-01-05
+    release: 26
+    mergedPR: 1137
+    openPR: 111
+    closedIssue: 1047
+    openIssue: 51
+    commit: 2309
+total:
+  release: 147
+  mergedPR: 3394
+  openPR: 111
+  closedIssue: 3495
+  openIssue: 69
+  commit: 7829
+---
+path: /home/runner/.x-repo/github.com/projectdiscovery/nuclei
+collectedAt: 2026-12-26T05:41:12Z
+loc:
+  Go:
+    code: 232789
+    comments: 29232
+    blanks: 33569
+    files: 1551
+  Yaml:
+    code: 8773
+    comments: 463
+    blanks: 1175
+    files: 316
+  Json:
+    code: 4527
+    comments: 0
+    blanks: 1
+    files: 7
+  TypeScript:
+    code: 1785
+    comments: 3442
+    blanks: 1501
+    files: 38
+  Makefile:
+    code: 258
+    comments: 14
+    blanks: 42
+    files: 1
+  JavaScript:
+    code: 153
+    comments: 17
+    blanks: 20
+    files: 4
+  Html:
+    code: 109
+    comments: 1
+    blanks: 10
+    files: 1
+  Pan:
+    code: 80
+    comments: 0
+    blanks: 10
+    files: 2
+  Xml:
+    code: 58
+    comments: 0
+    blanks: 0
+    files: 1
+  Toml:
+    code: 52
+    comments: 22
+    blanks: 6
+    files: 1
+  Java:
+    code: 39
+    comments: 0
+    blanks: 6
+    files: 2
+  Dockerfile:
+    code: 14
+    comments: 2
+    blanks: 5
+    files: 1
+  Python:
+    code: 2
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 6931
+    blanks: 3723
+    files: 37
+  Text:
+    code: 0
+    comments: 2430
+    blanks: 9
+    files: 15
+total:
+  code: 252079
+  comments: 42654
+  blanks: 40342
+  files: 1978
+---
+
+---
