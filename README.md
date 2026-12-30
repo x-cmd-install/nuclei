@@ -14,25 +14,15 @@ x install nuclei
 
 ## Code insight
 
-Total: **280,114** lines of code across **2075** files in the top 5 languages.
+Total: **280,443** lines of code across **2078** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 263,810 | 35,696 | 37,808 | 1711 |
-| Yaml | 8,794 | 463 | 1,179 | 317 |
+| Go | 264,125 | 35,808 | 37,882 | 1713 |
+| Yaml | 8,808 | 463 | 1,183 | 318 |
 | Json | 4,535 | 0 | 1 | 7 |
 | TypeScript | 2,219 | 5,327 | 2,282 | 39 |
 | Makefile | 263 | 16 | 42 | 1 |
-
-## OpenSSF Scorecard
-
-Overall score: **6.4 / 10**
-
-Lowest-scoring checks:
-
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -43,27 +33,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v3.11.1` (2026-08-08)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 9
 
 ## Popularity
 
-- **Stars**: 34,099 · **Forks**: 4,127 · **Open issues**: 3,677 · **Contributors**: 338
+- **Stars**: 34,131 · **Forks**: 4,127 · **Open issues**: 3,480 · **Contributors**: 337
 
 ## Totals (cumulative)
 
-- **Releases**: 147 · **Merged PRs**: 3491 · **Open PRs**: 108 · **Closed issues**: 3585 · **Open issues**: 92 · **Commits**: 7928
+- **Releases**: 147 · **Merged PRs**: 3190 · **Open PRs**: 42 · **Closed issues**: 3424 · **Open issues**: 56 · **Commits**: 7929
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 396 | 96 | 391 | 61 | 398 |
-| last60d | 2026-10-30 | 0 | 563 | 100 | 551 | 64 | 649 |
-| 90d | 2026-09-30 | 0 | 644 | 100 | 629 | 65 | 892 |
-| last180d | 2026-07-02 | 2 | 776 | 106 | 715 | 69 | 1145 |
-| 360d | 2026-01-03 | 7 | 952 | 108 | 841 | 70 | 1383 |
-| last720d | 2025-01-08 | 25 | 1229 | 108 | 1130 | 74 | 2405 |
+| 30d | 2026-11-30 | 0 | 99 | 30 | 235 | 25 | 399 |
+| last60d | 2026-10-31 | 0 | 262 | 34 | 390 | 28 | 650 |
+| 90d | 2026-10-01 | 0 | 341 | 34 | 468 | 29 | 893 |
+| last180d | 2026-07-03 | 2 | 473 | 39 | 554 | 33 | 1146 |
+| 360d | 2026-01-04 | 7 | 651 | 42 | 680 | 34 | 1384 |
+| last720d | 2025-01-09 | 25 | 924 | 42 | 969 | 38 | 2406 |
 
 ## Release assets
 
@@ -79,18 +69,6 @@ Lowest-scoring checks:
 | [nuclei_3.11.1_windows_386.zip](https://github.com/projectdiscovery/nuclei/releases/download/v3.11.1/nuclei_3.11.1_windows_386.zip) | 42.0 MiB | `native/win/x64` |
 | [nuclei_3.11.1_windows_amd64.zip](https://github.com/projectdiscovery/nuclei/releases/download/v3.11.1/nuclei_3.11.1_windows_amd64.zip) | 43.9 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **50** distros on [repology.org](https://repology.org/project/nuclei). **28** are ✅ on the latest upstream release, **16** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `3.11.1` | ✅ latest |
-| Fedora rawhide | `3.11.1` | ✅ latest |
-| Nix unstable | `3.11.1` | ✅ latest |
-| Void | `3.11.1` | ✅ latest |
-| Alpine edge | `3.11.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for nuclei lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `nuclei` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -100,4 +78,4 @@ Install metadata for nuclei lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:06:25Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:00:03Z._
